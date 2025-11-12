@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RiskProfileBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3d5c16bd2790fdc1481022c486a2134f78437dde")]
 [assembly: System.Reflection.AssemblyProductAttribute("RiskProfileBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RiskProfileBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
